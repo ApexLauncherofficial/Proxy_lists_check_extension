@@ -1,422 +1,422 @@
 [
  {
-  "ip": "159.195.246.123",
-  "port": 3128,
-  "protocol": "http",
-  "country_code": "AT",
-  "ms": 438
- },
- {
-  "ip": "84.42.63.113",
-  "port": 1080,
-  "protocol": "socks5",
-  "country_code": "RU",
-  "ms": 486
- },
- {
-  "ip": "90.188.20.181",
-  "port": 1080,
-  "protocol": "socks5",
-  "country_code": "RU",
-  "ms": 542
- },
- {
-  "ip": "176.62.229.96",
-  "port": 1080,
-  "protocol": "socks5",
+  "ip": "90.178.216.215",
+  "port": 4153,
+  "protocol": "socks4",
   "country_code": "CZ",
-  "ms": 659
- },
- {
-  "ip": "20.98.234.24",
-  "port": 8080,
-  "protocol": "http",
-  "country_code": "US",
-  "ms": 794
- },
- {
-  "ip": "5.255.109.35",
-  "port": 1080,
-  "protocol": "socks5",
-  "country_code": "NL",
-  "ms": 891
- },
- {
-  "ip": "85.117.56.29",
-  "port": 8080,
-  "protocol": "http",
-  "country_code": "GE",
-  "ms": 996
- },
- {
-  "ip": "159.89.177.19",
-  "port": 1080,
-  "protocol": "socks5",
-  "country_code": "US",
-  "ms": 1046
- },
- {
-  "ip": "148.230.247.181",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "MX",
-  "ms": 1089
- },
- {
-  "ip": "44.240.86.125",
-  "port": 3128,
-  "protocol": "http",
-  "country_code": "US",
-  "ms": 1164
- },
- {
-  "ip": "188.136.154.199",
-  "port": 7060,
-  "protocol": "http",
-  "country_code": "IR",
-  "ms": 1192
- },
- {
-  "ip": "217.145.94.124",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "BG",
-  "ms": 1221
- },
- {
-  "ip": "83.220.46.106",
-  "port": 4145,
-  "protocol": "socks4",
-  "country_code": "RU",
-  "ms": 1293
- },
- {
-  "ip": "203.86.122.227",
-  "port": 3128,
-  "protocol": "http",
-  "country_code": "HK",
-  "ms": 1304
- },
- {
-  "ip": "200.215.160.210",
-  "port": 5678,
-  "protocol": "socks4",
-  "country_code": "BR",
-  "ms": 1353
- },
- {
-  "ip": "14.0.16.195",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "VN",
-  "ms": 1379
- },
- {
-  "ip": "171.226.88.123",
-  "port": 25442,
-  "protocol": "socks4",
-  "country_code": "VN",
-  "ms": 1383
- },
- {
-  "ip": "109.197.55.234",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "RU",
-  "ms": 1414
- },
- {
-  "ip": "88.87.79.18",
-  "port": 3629,
-  "protocol": "socks4",
-  "country_code": "RU",
-  "ms": 1417
- },
- {
-  "ip": "104.222.245.104",
-  "port": 20055,
-  "protocol": "socks5",
-  "country_code": "US",
-  "ms": 1417
- },
- {
-  "ip": "81.23.187.118",
-  "port": 1080,
-  "protocol": "socks5",
-  "country_code": "RU",
-  "ms": 1452
- },
- {
-  "ip": "160.19.18.165",
-  "port": 8181,
-  "protocol": "http",
-  "country_code": "ID",
-  "ms": 1470
- },
- {
-  "ip": "120.28.192.179",
-  "port": 5050,
-  "protocol": "http",
-  "country_code": "PH",
-  "ms": 1525
- },
- {
-  "ip": "43.99.60.244",
-  "port": 8089,
-  "protocol": "http",
-  "country_code": "HK",
-  "ms": 1621
- },
- {
-  "ip": "123.121.96.210",
-  "port": 8888,
-  "protocol": "http",
-  "country_code": "CN",
-  "ms": 1658
+  "ms": 551
  },
  {
   "ip": "46.242.19.30",
   "port": 1080,
   "protocol": "socks5",
   "country_code": "RU",
-  "ms": 1731
+  "ms": 752
  },
  {
-  "ip": "43.156.199.142",
+  "ip": "20.98.234.24",
+  "port": 8080,
+  "protocol": "http",
+  "country_code": "US",
+  "ms": 844
+ },
+ {
+  "ip": "182.53.96.56",
+  "port": 4145,
+  "protocol": "socks4",
+  "country_code": "TH",
+  "ms": 1016
+ },
+ {
+  "ip": "178.253.99.68",
   "port": 1080,
   "protocol": "socks5",
-  "country_code": "SG",
-  "ms": 1817
+  "country_code": "SY",
+  "ms": 1028
  },
  {
-  "ip": "111.192.16.191",
-  "port": 8888,
+  "ip": "188.132.249.252",
+  "port": 8080,
   "protocol": "http",
-  "country_code": "CN",
-  "ms": 1853
+  "country_code": "SY",
+  "ms": 1099
  },
  {
-  "ip": "111.192.48.251",
-  "port": 8888,
+  "ip": "45.194.90.194",
+  "port": 8080,
   "protocol": "http",
-  "country_code": "CN",
-  "ms": 1855
+  "country_code": "IN",
+  "ms": 1146
  },
  {
-  "ip": "38.156.141.96",
-  "port": 999,
-  "protocol": "http",
-  "country_code": "MX",
-  "ms": 1868
- },
- {
-  "ip": "114.246.200.114",
-  "port": 8888,
-  "protocol": "http",
-  "country_code": "CN",
-  "ms": 1896
- },
- {
-  "ip": "36.92.193.99",
-  "port": 1080,
-  "protocol": "socks5",
-  "country_code": "ID",
-  "ms": 1976
- },
- {
-  "ip": "200.107.239.218",
-  "port": 999,
-  "protocol": "http",
-  "country_code": "HN",
-  "ms": 2000
- },
- {
-  "ip": "123.121.134.74",
-  "port": 8888,
-  "protocol": "http",
-  "country_code": "CN",
-  "ms": 2078
- },
- {
-  "ip": "118.71.190.189",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "VN",
-  "ms": 2176
- },
- {
-  "ip": "114.252.205.9",
-  "port": 8888,
-  "protocol": "http",
-  "country_code": "CN",
-  "ms": 2181
- },
- {
-  "ip": "180.191.120.247",
-  "port": 5050,
-  "protocol": "http",
-  "country_code": "PH",
-  "ms": 2227
- },
- {
-  "ip": "49.0.26.109",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "ID",
-  "ms": 2272
- },
- {
-  "ip": "179.189.249.130",
+  "ip": "177.74.141.8",
   "port": 5432,
   "protocol": "socks4",
   "country_code": "BR",
-  "ms": 2285
+  "ms": 1292
  },
  {
-  "ip": "154.66.108.52",
-  "port": 3629,
-  "protocol": "socks4",
-  "country_code": "LS",
-  "ms": 2322
- },
- {
-  "ip": "104.222.245.104",
-  "port": 20025,
-  "protocol": "socks5",
-  "country_code": "US",
-  "ms": 2435
- },
- {
-  "ip": "103.173.230.250",
-  "port": 8080,
-  "protocol": "http",
-  "country_code": "ID",
-  "ms": 2464
- },
- {
-  "ip": "49.0.85.207",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "TH",
-  "ms": 2474
- },
- {
-  "ip": "103.154.76.52",
-  "port": 8080,
-  "protocol": "socks4",
-  "country_code": "ID",
-  "ms": 2485
- },
- {
-  "ip": "197.157.194.10",
-  "port": 1080,
-  "protocol": "socks4",
-  "country_code": "BI",
-  "ms": 2488
- },
- {
-  "ip": "190.109.126.24",
-  "port": 1010,
-  "protocol": "http",
-  "country_code": "AR",
-  "ms": 2519
- },
- {
-  "ip": "103.66.148.86",
-  "port": 9999,
-  "protocol": "http",
-  "country_code": "PK",
-  "ms": 2666
- },
- {
-  "ip": "103.39.70.68",
-  "port": 1452,
-  "protocol": "http",
-  "country_code": "ID",
-  "ms": 2760
- },
- {
-  "ip": "144.79.37.51",
-  "port": 8080,
-  "protocol": "http",
-  "country_code": "ID",
-  "ms": 2761
- },
- {
-  "ip": "111.201.101.131",
-  "port": 8888,
-  "protocol": "http",
-  "country_code": "CN",
-  "ms": 2864
- },
- {
-  "ip": "47.247.130.54",
-  "port": 1080,
-  "protocol": "socks5",
-  "country_code": "IN",
-  "ms": 3049
- },
- {
-  "ip": "54.92.66.126",
+  "ip": "137.131.173.3",
   "port": 3128,
   "protocol": "http",
-  "country_code": "JP",
-  "ms": 3083
+  "country_code": "BR",
+  "ms": 1307
  },
  {
-  "ip": "180.191.143.156",
-  "port": 8081,
+  "ip": "83.237.214.70",
+  "port": 1080,
+  "protocol": "socks5",
+  "country_code": "RU",
+  "ms": 1319
+ },
+ {
+  "ip": "200.196.63.134",
+  "port": 4145,
+  "protocol": "socks4",
+  "country_code": "BR",
+  "ms": 1334
+ },
+ {
+  "ip": "14.0.16.195",
+  "port": 1080,
+  "protocol": "socks4",
+  "country_code": "VN",
+  "ms": 1350
+ },
+ {
+  "ip": "200.215.160.210",
+  "port": 5678,
+  "protocol": "socks4",
+  "country_code": "BR",
+  "ms": 1367
+ },
+ {
+  "ip": "44.240.86.125",
+  "port": 3128,
   "protocol": "http",
-  "country_code": "PH",
-  "ms": 3210
+  "country_code": "US",
+  "ms": 1373
+ },
+ {
+  "ip": "202.40.179.18",
+  "port": 4145,
+  "protocol": "socks4",
+  "country_code": "BD",
+  "ms": 1380
  },
  {
   "ip": "111.192.61.250",
   "port": 8888,
   "protocol": "http",
   "country_code": "CN",
-  "ms": 3388
+  "ms": 1403
  },
  {
-  "ip": "85.172.81.216",
+  "ip": "187.19.127.180",
+  "port": 4153,
+  "protocol": "socks4",
+  "country_code": "BR",
+  "ms": 1404
+ },
+ {
+  "ip": "159.195.246.123",
+  "port": 3128,
+  "protocol": "http",
+  "country_code": "AT",
+  "ms": 1420
+ },
+ {
+  "ip": "168.253.92.93",
+  "port": 10808,
+  "protocol": "socks5",
+  "country_code": "ZA",
+  "ms": 1437
+ },
+ {
+  "ip": "109.235.188.171",
+  "port": 1080,
+  "protocol": "socks4",
+  "country_code": "RU",
+  "ms": 1475
+ },
+ {
+  "ip": "203.86.122.227",
+  "port": 3128,
+  "protocol": "http",
+  "country_code": "HK",
+  "ms": 1478
+ },
+ {
+  "ip": "190.104.8.142",
+  "port": 14888,
+  "protocol": "socks4",
+  "country_code": "BO",
+  "ms": 1517
+ },
+ {
+  "ip": "177.66.43.189",
+  "port": 4145,
+  "protocol": "socks4",
+  "country_code": "BR",
+  "ms": 1551
+ },
+ {
+  "ip": "114.246.200.114",
+  "port": 8888,
+  "protocol": "http",
+  "country_code": "CN",
+  "ms": 1571
+ },
+ {
+  "ip": "47.237.0.133",
+  "port": 31433,
+  "protocol": "socks5",
+  "country_code": "SG",
+  "ms": 1582
+ },
+ {
+  "ip": "43.99.60.244",
+  "port": 8089,
+  "protocol": "http",
+  "country_code": "HK",
+  "ms": 1606
+ },
+ {
+  "ip": "186.233.1.27",
+  "port": 1080,
+  "protocol": "socks4",
+  "country_code": "BR",
+  "ms": 1644
+ },
+ {
+  "ip": "54.37.231.212",
+  "port": 42313,
+  "protocol": "http",
+  "country_code": "FR",
+  "ms": 1695
+ },
+ {
+  "ip": "176.215.246.216",
   "port": 1080,
   "protocol": "socks5",
   "country_code": "RU",
-  "ms": 3415
+  "ms": 1735
  },
  {
-  "ip": "188.132.222.141",
-  "port": 8080,
+  "ip": "81.12.89.73",
+  "port": 4153,
+  "protocol": "socks4",
+  "country_code": "IR",
+  "ms": 1767
+ },
+ {
+  "ip": "116.212.156.72",
+  "port": 1080,
+  "protocol": "socks4",
+  "country_code": "KH",
+  "ms": 1966
+ },
+ {
+  "ip": "114.249.208.142",
+  "port": 8888,
   "protocol": "http",
-  "country_code": "SY",
-  "ms": 3453
+  "country_code": "CN",
+  "ms": 2042
  },
  {
-  "ip": "88.204.22.105",
-  "port": 8080,
+  "ip": "31.59.120.206",
+  "port": 40000,
+  "protocol": "socks5",
+  "country_code": "FR",
+  "ms": 2090
+ },
+ {
+  "ip": "148.230.247.181",
+  "port": 1080,
+  "protocol": "socks4",
+  "country_code": "MX",
+  "ms": 2116
+ },
+ {
+  "ip": "181.79.89.140",
+  "port": 999,
   "protocol": "http",
-  "country_code": "RU",
-  "ms": 3469
+  "country_code": "CO",
+  "ms": 2144
  },
  {
-  "ip": "85.117.56.114",
-  "port": 8080,
-  "protocol": "http",
-  "country_code": "GE",
-  "ms": 3498
+  "ip": "159.192.97.129",
+  "port": 5678,
+  "protocol": "socks4",
+  "country_code": "TH",
+  "ms": 2192
  },
  {
-  "ip": "103.148.45.175",
-  "port": 8080,
+  "ip": "87.76.138.212",
+  "port": 1080,
+  "protocol": "socks5",
+  "country_code": "TR",
+  "ms": 2302
+ },
+ {
+  "ip": "49.0.85.207",
+  "port": 1080,
+  "protocol": "socks4",
+  "country_code": "TH",
+  "ms": 2431
+ },
+ {
+  "ip": "103.175.238.206",
+  "port": 8082,
   "protocol": "http",
   "country_code": "ID",
-  "ms": 3600
+  "ms": 2432
+ },
+ {
+  "ip": "58.147.186.218",
+  "port": 8081,
+  "protocol": "http",
+  "country_code": "ID",
+  "ms": 2438
+ },
+ {
+  "ip": "114.246.201.118",
+  "port": 8888,
+  "protocol": "http",
+  "country_code": "CN",
+  "ms": 2453
+ },
+ {
+  "ip": "192.232.48.24",
+  "port": 1080,
+  "protocol": "socks5",
+  "country_code": "ID",
+  "ms": 2461
+ },
+ {
+  "ip": "111.201.101.131",
+  "port": 8888,
+  "protocol": "http",
+  "country_code": "CN",
+  "ms": 2465
+ },
+ {
+  "ip": "103.167.53.10",
+  "port": 1080,
+  "protocol": "socks4",
+  "country_code": "IN",
+  "ms": 2601
+ },
+ {
+  "ip": "200.122.92.211",
+  "port": 5678,
+  "protocol": "socks4",
+  "country_code": "AR",
+  "ms": 2755
+ },
+ {
+  "ip": "93.188.80.28",
+  "port": 3128,
+  "protocol": "http",
+  "country_code": "UZ",
+  "ms": 2762
+ },
+ {
+  "ip": "43.156.199.142",
+  "port": 1080,
+  "protocol": "socks5",
+  "country_code": "SG",
+  "ms": 2800
+ },
+ {
+  "ip": "160.19.146.179",
+  "port": 2022,
+  "protocol": "http",
+  "country_code": "ID",
+  "ms": 2956
+ },
+ {
+  "ip": "2.59.43.253",
+  "port": 22222,
+  "protocol": "http",
+  "country_code": "RU",
+  "ms": 2960
+ },
+ {
+  "ip": "123.121.134.74",
+  "port": 8888,
+  "protocol": "http",
+  "country_code": "CN",
+  "ms": 2964
+ },
+ {
+  "ip": "111.119.162.248",
+  "port": 10911,
+  "protocol": "http",
+  "country_code": "MY",
+  "ms": 2991
+ },
+ {
+  "ip": "45.179.200.37",
+  "port": 999,
+  "protocol": "http",
+  "country_code": "CO",
+  "ms": 3108
  },
  {
   "ip": "103.179.84.185",
   "port": 8089,
   "protocol": "http",
   "country_code": "ID",
-  "ms": 3781
+  "ms": 3339
+ },
+ {
+  "ip": "103.155.196.83",
+  "port": 8082,
+  "protocol": "http",
+  "country_code": "ID",
+  "ms": 3449
+ },
+ {
+  "ip": "171.226.88.123",
+  "port": 25442,
+  "protocol": "socks4",
+  "country_code": "VN",
+  "ms": 3611
+ },
+ {
+  "ip": "103.146.38.89",
+  "port": 3127,
+  "protocol": "http",
+  "country_code": "ID",
+  "ms": 3745
+ },
+ {
+  "ip": "103.233.207.34",
+  "port": 1080,
+  "protocol": "socks5",
+  "country_code": "MM",
+  "ms": 4017
+ },
+ {
+  "ip": "54.92.66.126",
+  "port": 3128,
+  "protocol": "http",
+  "country_code": "JP",
+  "ms": 4227
+ },
+ {
+  "ip": "103.146.38.23",
+  "port": 1111,
+  "protocol": "http",
+  "country_code": "ID",
+  "ms": 4284
+ },
+ {
+  "ip": "113.192.31.182",
+  "port": 8080,
+  "protocol": "http",
+  "country_code": "ID",
+  "ms": 4397
  }
 ]
